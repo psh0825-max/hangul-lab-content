@@ -2784,5 +2784,236 @@
         }
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "items": [
+      {
+        "kind": "ahead",
+        "topic": "drama",
+        "headline": "Song Hye-kyo and Gong Yoo arrive on Friday in “Tantara”",
+        "body": "Netflix releases the 22-episode drama in three weekly parts: 11, 18 and 25 December. Song Hye-kyo plays Min-ja, who claws her way out of a poor childhood into the music business, with Gong Yoo as Dong-gu, the childhood friend who fights for her dreams.",
+        "source": {
+          "name": "What’s on Netflix",
+          "url": "https://www.whats-on-netflix.com/news/k-dramas/netflix-k-dramas-december-2026-preview-tantara/"
+        },
+        "word": {
+          "ko": "꿈",
+          "en": "a dream"
+        }
+      },
+      {
+        "kind": "evergreen",
+        "topic": "food",
+        "headline": "In Korea, strawberries are a winter fruit",
+        "body": "Almost all Korean strawberries grow in greenhouses, so the first ones reach shops in late November and cafés and hotels fill their winter menus with strawberry cakes and buffets. Seolhyang is the variety you will meet most often; Daejeon’s Sungsimdang bakery sells a strawberry cake only in winter that people travel across the country for.",
+        "source": {
+          "name": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/lifestyle/travel-food/20260120/when-winter-turns-sweet-everything-you-need-to-know-about-korean-strawberries"
+        },
+        "word": {
+          "ko": "딸기",
+          "en": "a strawberry"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "items": [
+      {
+        "kind": "ahead",
+        "topic": "culture",
+        "headline": "Sol LeWitt’s wall drawings are on show in Yongsan",
+        "body": "“Sol LeWitt: Open Structure”, covering nearly five decades of the conceptual artist’s work, runs at the Amorepacific Museum of Art until 28 February. The wall drawings were redrawn for Seoul by Korean art students, following the artist’s written instructions. LeWitt himself served in the US Army during the Korean War.",
+        "source": {
+          "name": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10874058"
+        },
+        "word": {
+          "ko": "선",
+          "en": "a line"
+        }
+      },
+      {
+        "kind": "evergreen",
+        "topic": "food",
+        "headline": "A warm cup for cold hands: saenggang-cha",
+        "body": "When your hands and feet feel icy, Korean health writers suggest ginger tea, saenggang-cha, with a little honey. For a cold the usual pick is yuja-cha, citron tea, and for a tired evening, jujube tea. Citron and quince teas come as a sweet syrup you stir into hot water, so go easy at night.",
+        "source": {
+          "name": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/southkorea/health/20260103/choosing-the-right-winter-tea-for-your-symptoms-how-to-warm-up-from-the-inside-out"
+        },
+        "word": {
+          "ko": "생강",
+          "en": "ginger"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "items": [
+      {
+        "kind": "ahead",
+        "topic": "culture",
+        "headline": "A maze of mirrors in Bukchon",
+        "body": "Stage designer Es Devlin, known for Beyoncé and U2 tours, has her first Korean solo show at Futura Seoul in Bukchon until 17 January. Visitors walk through a wall of books into a room of mirrors and add their own sketches to an endless roll of paper. Adult tickets are 22,000 won.",
+        "source": {
+          "name": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/lifestyle/es-devlin-brings-her-works-on-breaching-voids-creating-connection-to-seoul/12823848"
+        },
+        "word": {
+          "ko": "거울",
+          "en": "a mirror"
+        }
+      },
+      {
+        "kind": "evergreen",
+        "topic": "culture",
+        "headline": "Why Christmas in Korea is for couples",
+        "body": "Christmas is a public holiday in Korea, but families gather at Seollal and Chuseok, so Christmas Eve has become a date night. Popular restaurants and hotels book out early, and foreign papers have called it Valentine’s Day with Santa. Many singles say they feel left out.",
+        "source": {
+          "name": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/news/2024-12-21/why/WHY-Valentines-Day-with-Santa-How-Christmas-became-a-couples-holiday-in-Korea/2205575"
+        },
+        "word": {
+          "ko": "솔로",
+          "en": "single, not dating"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "items": [
+      {
+        "kind": "ahead",
+        "topic": "culture",
+        "headline": "Do Ho Suh, beyond the fabric houses",
+        "body": "The artist famous for houses sewn from see-through fabric has his first full survey in Seoul at the National Museum of Modern and Contemporary Art, until 9 February. More than 500 works include his kindergarten drawings, thread paintings and recent pieces about becoming a father. The show travels to Tokyo and Hong Kong next year.",
+        "source": {
+          "name": "The Korea Times",
+          "url": "https://koreatimes.co.kr/lifestyle/arts-theater/20260826/do-ho-suh-returns-to-seoul-with-exhibition-beyond-fabric-walls"
+        },
+        "word": {
+          "ko": "집",
+          "en": "a house, home"
+        }
+      },
+      {
+        "kind": "evergreen",
+        "topic": "food",
+        "headline": "Daegae: the east coast’s winter crab",
+        "body": "Snow crab, daegae, is landed at east-coast harbours such as Uljin only in the cold months, roughly November to April; locals say late January to March is best. Its cousin, red snow crab or honggae, is sold all year and tastes milder. Turn the crab over to tell them apart: daegae have a white belly.",
+        "source": {
+          "name": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/korea/make-the-most-of-crab-season/10642597"
+        },
+        "word": {
+          "ko": "대게",
+          "en": "snow crab"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "items": [
+      {
+        "kind": "ahead",
+        "topic": "festival",
+        "headline": "The Seoul Lantern Festival lights up Cheonggyecheon tonight",
+        "body": "The 18th Seoul Lantern Festival opens on Friday 11 December and runs until 31 January along the stream from Cheonggye Plaza to Samil Bridge, from 6 to 11 pm. This year’s theme is “Seoul’s Romance: A Symphony of Light”, with traditional hanji lanterns and media art.",
+        "source": {
+          "name": "Seoul Tourism Organization",
+          "url": "https://www.sto.or.kr/tourism03/view?stBusinessSeq=14"
+        },
+        "word": {
+          "ko": "초롱",
+          "en": "a lantern"
+        }
+      },
+      {
+        "kind": "evergreen",
+        "topic": "travel",
+        "headline": "Missed the last train? Look for an N bus",
+        "body": "Seoul runs 14 late-night “owl bus” routes, olppaemi beoseu, roughly from 11 pm to 6 am. Their numbers start with N, they follow their own routes through Hongdae, Jongno, Gangnam and other night spots, and the adult fare is 2,500 won. Taxis add a late-night surcharge from 10 pm to 4 am.",
+        "source": {
+          "name": "The Soul of Seoul",
+          "url": "https://thesoulofseoul.net/how-to-get-home-after-midnight-in-seoul/"
+        },
+        "word": {
+          "ko": "심야",
+          "en": "late at night"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "items": [
+      {
+        "kind": "ahead",
+        "topic": "music",
+        "headline": "Davichi sing in the round this weekend",
+        "body": "The duo play KSPO DOME in Seoul at 6 pm on Saturday 12 December and 5 pm on Sunday, their third solo concert there and their first on a 360-degree stage. Fans voted on part of the set list. The shows, called “In Our Scenes”, sold out in October.",
+        "source": {
+          "name": "Sports Kyunghyang",
+          "url": "https://sports.khan.co.kr/en/article/202610110728007"
+        },
+        "word": {
+          "ko": "매진",
+          "en": "sold out"
+        }
+      },
+      {
+        "kind": "evergreen",
+        "topic": "travel",
+        "headline": "Plan ahead for the first sunrise of the year",
+        "body": "Watching haedoji, the sunrise, on 1 January is a Korean tradition. Ganjeolgot in Ulsan is the first place in the country to see it; Homigot in Pohang frames it with its “Hand of Harmony” sculpture. Closer to Seoul, Gosam Lake in Anseong is known for its misty dawns.",
+        "source": {
+          "name": "Korea.net",
+          "url": "https://www.korea.net/NewsFocus/FoodTravel/view?articleId=244537"
+        },
+        "word": {
+          "ko": "해돋이",
+          "en": "sunrise"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "items": [
+      {
+        "kind": "ahead",
+        "topic": "music",
+        "headline": "Year-end music shows: the dates to save",
+        "body": "The KBS Song Festival is on Friday 18 December at 7 pm at KBS Arena, with TXT, NMIXX and MAMAMOO in the line-up. The SBS Gayo Daejeon follows on 24 December at KINTEX in Goyang, and the Golden Disc Awards are on 9–10 January in Vietnam.",
+        "source": {
+          "name": "Soompi",
+          "url": "https://www.soompi.com/article/1882479wpp/guide-to-2026-year-end-shows-and-upcoming-awards-shows-schedules-lineups-nominees-and-more"
+        },
+        "word": {
+          "ko": "가요",
+          "en": "popular songs"
+        }
+      },
+      {
+        "kind": "evergreen",
+        "topic": "language",
+        "headline": "Yeongha: below zero",
+        "body": "Listen for 영하 in winter weather reports: it means below zero Celsius, as in 영하 10도, minus ten degrees. When a forecaster says 영하 기온, it is time for long johns and the long padded coats Koreans call 롱패딩.",
+        "source": {
+          "name": "Korea Economic Institute of America",
+          "url": "https://keia.org/analysis/ten-useful-korean-words-for-winter/"
+        },
+        "word": {
+          "ko": "영하",
+          "en": "below zero"
+        }
+      }
+    ]
   }
 ]

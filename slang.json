@@ -900,5 +900,71 @@
       "ko": "오늘은 얼빡샷 찍어 볼까?",
       "en": "Shall we take face-filling close-ups today?"
     }
+  },
+  {
+    "ko": "소확행",
+    "en": "A small but sure happiness",
+    "register": "casual",
+    "lit": "short for 소소하지만 확실한 행복",
+    "note": "A warm drink on a cold day, a new episode of your drama, a nap on Sunday. Used everywhere, from ads and cafés to friends’ posts about little everyday pleasures.",
+    "example": {
+      "ko": "퇴근하고 붕어빵 사 먹는 게 내 소확행이야",
+      "en": "Buying fish-shaped pastries after work is my little happiness."
+    }
+  },
+  {
+    "ko": "워라밸",
+    "en": "Work-life balance",
+    "register": "casual",
+    "lit": "from the English “work-life balance”",
+    "note": "The phrase squeezed into three syllables. You will hear it in job ads, news stories and complaints about overtime.",
+    "example": {
+      "ko": "이 회사는 워라밸이 좋아",
+      "en": "This company has a good work-life balance."
+    }
+  },
+  {
+    "ko": "카공족",
+    "en": "Café studiers",
+    "register": "casual",
+    "lit": "카페 (café) + 공부 (study) + 족 (tribe)",
+    "note": "People who spend hours studying or working on a laptop in a café. Some cafés post signs limiting them; others welcome them with plug sockets.",
+    "example": {
+      "ko": "이 카페는 카공족이 많아",
+      "en": "Lots of people study in this café."
+    }
+  },
+  {
+    "ko": "제곧내",
+    "en": "The title says it all",
+    "register": "young",
+    "lit": "short for 제목이 곧 내용",
+    "note": "Written in online posts and chat when the subject line already holds the whole message, so there is nothing more to read.",
+    "example": {
+      "ko": "제곧내. 내일 모임 취소!",
+      "en": "Title says it all: tomorrow’s meetup is cancelled!"
+    }
+  },
+  {
+    "ko": "핑프",
+    "en": "Someone who will not look it up",
+    "register": "young",
+    "lit": "short for “finger princess”",
+    "note": "A teasing word for someone who asks questions they could answer with a quick search, as if their fingers were too precious to type. Can sound rude, so use it only with friends.",
+    "example": {
+      "ko": "검색하면 나오잖아, 핑프야?",
+      "en": "You could just search it — too lazy to look it up?"
+    }
+  },
+  {
+    "ko": "꿀잠",
+    "en": "A sweet, deep sleep",
+    "register": "casual",
+    "lit": "꿀 (honey) + 잠 (sleep)",
+    "note": "Honey once more means “really good”, as in 꿀잼 and 꿀팁. Said after a great night’s sleep or a perfect nap.",
+    "example": {
+      "ko": "어제 전기장판 켜고 꿀잠 잤어",
+      "en": "I turned on the electric blanket and slept like a baby last night."
+    }
   }
 ]
