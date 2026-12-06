@@ -966,5 +966,71 @@
       "ko": "어제 전기장판 켜고 꿀잠 잤어",
       "en": "I turned on the electric blanket and slept like a baby last night."
     }
+  },
+  {
+    "ko": "웃프다",
+    "en": "Funny but sad",
+    "register": "casual",
+    "lit": "웃기다 (funny) + 슬프다 (sad)",
+    "note": "For moments you have to laugh at even though they hurt a little — missing the bus by one second, or your phone dying just as you reach the front of a queue. Common in comments and everyday chat.",
+    "example": {
+      "ko": "시험 끝나고 답이 생각났어. 웃프다",
+      "en": "I remembered the answer right after the exam. Funny but sad."
+    }
+  },
+  {
+    "ko": "혼술",
+    "en": "Drinking alone",
+    "register": "casual",
+    "lit": "혼자 (alone) + 술 (alcohol)",
+    "note": "The partner word of 혼밥: a drink on your own at home or at a bar seat. Once seen as a little sad, it is now an ordinary choice, and the word shows up in dramas, menus and social posts.",
+    "example": {
+      "ko": "오늘은 집에서 혼술하려고",
+      "en": "I am going to have a drink by myself at home tonight."
+    }
+  },
+  {
+    "ko": "댕댕이",
+    "en": "A doggo",
+    "register": "casual",
+    "lit": "from 멍멍이 (doggy), with 멍 written as 댕 because the letters look alike",
+    "note": "An affectionate word for a dog, used everywhere from pet cafés to ads. It started as online wordplay on how 멍 and 댕 look, and is now just the cute word for a pup.",
+    "example": {
+      "ko": "우리 집 댕댕이 좀 봐",
+      "en": "Look at our doggo."
+    }
+  },
+  {
+    "ko": "무물",
+    "en": "Ask me anything",
+    "register": "young",
+    "lit": "short for 무엇이든 물어보세요",
+    "note": "The Korean “AMA”. Idols, streamers and friends post a 무물 on Instagram stories and answer the questions that come in.",
+    "example": {
+      "ko": "오늘 밤 무물 받아요!",
+      "en": "Taking questions tonight — ask me anything!"
+    }
+  },
+  {
+    "ko": "반모",
+    "en": "Switching to casual speech",
+    "register": "young",
+    "lit": "short for 반말 모드 (casual-speech mode)",
+    "note": "Used online when two people agree to drop polite endings and talk as friends: “반모 할까요?” Ask first — switching without asking can feel rude, especially with someone older.",
+    "example": {
+      "ko": "우리 동갑이네요. 반모 할래요?",
+      "en": "We are the same age. Shall we talk casually?"
+    }
+  },
+  {
+    "ko": "띵작",
+    "en": "A masterpiece",
+    "register": "young",
+    "lit": "from 명작 (masterpiece), with 명 written as 띵 because the letters look alike",
+    "note": "Wordplay from the same online trend as 댕댕이. Said about a drama, film, song or game you loved, like saying “an absolute classic”.",
+    "example": {
+      "ko": "이 드라마 진짜 띵작이야",
+      "en": "This drama is a real masterpiece."
+    }
   }
 ]

@@ -1,5 +1,17 @@
 [
   {
+    "id": "yb2j78gIfBg",
+    "kind": "word",
+    "title": "Why 얼빡샷 sounds like 얼빡쌷",
+    "spell": "얼빡샷",
+    "sound": "얼빡쌷",
+    "rule": "tensification",
+    "topic": "slang",
+    "channel": "lightonpluslab",
+    "published": "2026-12-06",
+    "seconds": 52
+  },
+  {
     "id": "JNrg_6-xH5E",
     "kind": "word",
     "title": "Why 만 원이에요 sounds like 만 워니에요",
@@ -455,14 +467,6 @@
     "channel": "personal",
     "published": "2026-11-08",
     "seconds": 32
-  },
-  {
-    "id": "aX8CLbgEzHE",
-    "kind": "lesson",
-    "title": "Korean Pronunciation Rules: Why Words Don't Sound the Way They're Spelled",
-    "channel": "personal",
-    "published": "2026-11-08",
-    "seconds": 372
   },
   {
     "id": "O2iFE2R4bsk",
