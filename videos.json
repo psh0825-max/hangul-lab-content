@@ -1,5 +1,101 @@
 [
   {
+    "id": "fWHqf0jXEYc",
+    "kind": "word",
+    "title": "Why 소확행 sounds like 소화캥",
+    "spell": "소확행",
+    "sound": "소화캥",
+    "rule": "aspiration",
+    "topic": "slang",
+    "channel": "lightonpluslab",
+    "published": "2026-12-13",
+    "seconds": 53
+  },
+  {
+    "id": "vk9I3Fphq9A",
+    "kind": "word",
+    "title": "Why 잤어 sounds like 자써 (winter Korean)",
+    "spell": "잤어",
+    "sound": "자써",
+    "rule": "liaison",
+    "topic": "everyday",
+    "channel": "lightonpluslab",
+    "published": "2026-12-12",
+    "seconds": 52
+  },
+  {
+    "id": "dzWvz8FNrcs",
+    "kind": "word",
+    "title": "Why 많아 sounds like 마나 (cafe Korean)",
+    "spell": "많아",
+    "sound": "마나",
+    "rule": "hDrop",
+    "topic": "everyday",
+    "channel": "lightonpluslab",
+    "published": "2026-12-11",
+    "seconds": 50
+  },
+  {
+    "id": "DqSx2WqAd50",
+    "kind": "word",
+    "title": "Why 입맛이 sounds like 임마시",
+    "spell": "입맛이",
+    "sound": "임마시",
+    "rule": "nasalization",
+    "topic": "everyday",
+    "channel": "personal",
+    "published": "2026-12-10",
+    "seconds": 69
+  },
+  {
+    "id": "SDSbpWQXuLI",
+    "kind": "word",
+    "title": "Why 제곧내 sounds like 제곤내",
+    "spell": "제곧내",
+    "sound": "제곤내",
+    "rule": "nasalization",
+    "topic": "slang",
+    "channel": "lightonpluslab",
+    "published": "2026-12-10",
+    "seconds": 54
+  },
+  {
+    "id": "-SO21psIIj0",
+    "kind": "word",
+    "title": "Why 티켓 sounds like 티켇 (not ti-kes)",
+    "spell": "티켓",
+    "sound": "티켇",
+    "rule": "neutralization",
+    "topic": "everyday",
+    "channel": "lightonpluslab",
+    "published": "2026-12-09",
+    "seconds": 38
+  },
+  {
+    "id": "izIq96oRZEU",
+    "kind": "word",
+    "title": "Why 좋아해 sounds like 조아해",
+    "spell": "좋아해",
+    "sound": "조아해",
+    "rule": "hDrop",
+    "topic": "everyday",
+    "channel": "lightonpluslab",
+    "published": "2026-12-08",
+    "seconds": 50
+  },
+  {
+    "id": "cNh3Vuc6GSo",
+    "kind": "word",
+    "title": "Why 많관부 sounds like 만콴부",
+    "spell": "많관부",
+    "sound": "만콴부",
+    "rule": "aspiration",
+    "topic": "slang",
+    "channel": "lightonpluslab",
+    "published": "2026-12-07",
+    "seconds": 58
+  },
+  {
     "id": "yb2j78gIfBg",
     "kind": "word",
     "title": "Why 얼빡샷 sounds like 얼빡쌷",
@@ -22,18 +118,6 @@
     "channel": "lightonpluslab",
     "published": "2026-12-05",
     "seconds": 41
-  },
-  {
-    "id": "dI4vdK7Zhv8",
-    "kind": "word",
-    "title": "Why 많관부 sounds like 만콴부",
-    "spell": "많관부",
-    "sound": "만콴부",
-    "rule": "aspiration",
-    "topic": "slang",
-    "channel": "personal",
-    "published": "2026-12-04",
-    "seconds": 58
   },
   {
     "id": "WYBpyGEyFWw",
@@ -205,14 +289,14 @@
     "seconds": 40
   },
   {
-    "id": "0ktXRl26L6U",
+    "id": "A4Z4Ku6Xxt8",
     "kind": "word",
     "title": "Why 존맛 sounds like 존맏",
     "spell": "존맛",
     "sound": "존맏",
     "rule": "neutralization",
     "topic": "slang",
-    "channel": "lightonpluslab",
+    "channel": "personal",
     "published": "2026-11-21",
     "seconds": 28
   },
@@ -229,26 +313,26 @@
     "seconds": 29
   },
   {
-    "id": "HKGukF8Q0tc",
+    "id": "bzQQZe_fOrw",
     "kind": "word",
     "title": "Why 중꺾마 sounds like 중껑마",
     "spell": "중꺾마",
     "sound": "중껑마",
     "rule": "nasalization",
     "topic": "slang",
-    "channel": "lightonpluslab",
+    "channel": "personal",
     "published": "2026-11-20",
     "seconds": 32
   },
   {
-    "id": "XezNu3N4H9Y",
+    "id": "UqImPoPoPDo",
     "kind": "word",
     "title": "Why 혼밥했어 sounds like 혼바패써",
     "spell": "혼밥했어",
     "sound": "혼바패써",
     "rule": "aspiration",
     "topic": "everyday",
-    "channel": "lightonpluslab",
+    "channel": "personal",
     "published": "2026-11-20",
     "seconds": 37
   },
@@ -265,18 +349,6 @@
     "seconds": 31
   },
   {
-    "id": "Ud5uxzwzgVE",
-    "kind": "word",
-    "title": "Why 좋댓구알 sounds like 조탣꾸알 (Korean YouTube slang)",
-    "spell": "좋댓구알",
-    "sound": "조탣꾸알",
-    "rule": "aspiration",
-    "topic": "slang",
-    "channel": "lightonpluslab",
-    "published": "2026-11-19",
-    "seconds": 35
-  },
-  {
     "id": "_yzy9qjtuo0",
     "kind": "word",
     "title": "Why 킹받네 sounds like 킹반네 (K-pop comment slang)",
@@ -287,6 +359,18 @@
     "channel": "personal",
     "published": "2026-11-18",
     "seconds": 37
+  },
+  {
+    "id": "Bip_zubBLls",
+    "kind": "word",
+    "title": "Why 좋댓구알 sounds like 조탣꾸알 (Korean YouTube slang)",
+    "spell": "좋댓구알",
+    "sound": "조탣꾸알",
+    "rule": "aspiration",
+    "topic": "slang",
+    "channel": "personal",
+    "published": "2026-11-18",
+    "seconds": 35
   },
   {
     "id": "iVj1sMDPE1k",
@@ -467,6 +551,14 @@
     "channel": "personal",
     "published": "2026-11-08",
     "seconds": 32
+  },
+  {
+    "id": "aX8CLbgEzHE",
+    "kind": "lesson",
+    "title": "Korean Pronunciation Rules: Why Words Don't Sound the Way They're Spelled",
+    "channel": "personal",
+    "published": "2026-11-08",
+    "seconds": 372
   },
   {
     "id": "O2iFE2R4bsk",

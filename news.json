@@ -3246,5 +3246,236 @@
         }
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "items": [
+      {
+        "kind": "ahead",
+        "topic": "culture",
+        "headline": "Mummies — and mummified cats — at the Seoul Arts Center",
+        "body": "About 150 ancient Egyptian artefacts from the Brooklyn Museum are on show at the Seoul Arts Center until 11 April, from tomb paintings to the mummy of a priest named Hor. Don’t miss the pair of cat mummies linked to Bastet, goddess of love and home. Adult tickets are listed at 22,000 won on Ticket Link, Interpark and Naver.",
+        "source": {
+          "name": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/lifestyle/ancient-egyptian-mummies-cat-relics-at-heart-of-major-seoul-exhibition-this-winter/12925691"
+        },
+        "word": {
+          "ko": "미라",
+          "en": "a mummy"
+        }
+      },
+      {
+        "kind": "evergreen",
+        "topic": "food",
+        "headline": "Gunbam: chestnuts roasted in the cold",
+        "body": "The colder it gets, the more Koreans crave roasted chestnuts and sweet potatoes — in a 2017 survey about a quarter of adults named them their favourite winter snack. An old folk song, “Chestnut Ballad,” is about street sellers roasting them on chilly days, and chestnuts still appear at ancestral rites as a symbol of abundance.",
+        "source": {
+          "name": "Korea.net",
+          "url": "https://www.korea.net/NewsFocus/Culture/view?articleId=183345"
+        },
+        "word": {
+          "ko": "군밤",
+          "en": "roasted chestnuts"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "items": [
+      {
+        "kind": "ahead",
+        "topic": "culture",
+        "headline": "Friday is Christmas Day, a public holiday",
+        "body": "Christmas Day, Friday 25 December, is a national holiday in Korea — one of 14 this year — so it makes a three-day weekend. Trees and lights are up all over the country. If you are planning a Christmas dinner out, book this week: restaurants and the big Christmas markets fill up fast.",
+        "source": {
+          "name": "Korea Tourism Organization",
+          "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=140038"
+        },
+        "word": {
+          "ko": "성탄절",
+          "en": "Christmas Day"
+        }
+      },
+      {
+        "kind": "evergreen",
+        "topic": "music",
+        "headline": "Why Korean streets play so few carols",
+        "body": "Visitors are often surprised how quiet Korean streets are at Christmas. One reason is copyright: cafés, restaurants, gyms and shops of 50 square metres or more must pay royalties to play songs. Smaller shops are exempt, but many owners are unsure of the rules and skip carols to stay out of trouble.",
+        "source": {
+          "name": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/lifestyle/trends/20211216/silent-christmas-koreans-forgoing-christmas-songs"
+        },
+        "word": {
+          "ko": "캐럴",
+          "en": "a Christmas carol"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "items": [
+      {
+        "kind": "ahead",
+        "topic": "shopping",
+        "headline": "A 1980s New York street inside The Hyundai Seoul",
+        "body": "Until 31 December, The Hyundai Seoul in Yeouido runs “Christmas in New York City,” with 13 red-brick storefronts, its teddy-bear mascot and a listening corner where carols play on vinyl. Entry is free with a booking in the store’s app or an on-site QR registration, 10:30 am to 7:30 pm — a warm option on a freezing day.",
+        "source": {
+          "name": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/lifestyle/people-events/20261210/5-seoul-christmas-markets-to-visit-for-holiday-shopping"
+        },
+        "word": {
+          "ko": "백화점",
+          "en": "a department store"
+        }
+      },
+      {
+        "kind": "evergreen",
+        "topic": "culture",
+        "headline": "The coffee-shop planner people collect stickers for",
+        "body": "Every winter Starbucks Korea runs an e-Frequency event: buy enough drinks — in 2022 it took 17, including three designated ones — and you can claim next year’s planner. It is popular enough that people buy and sell single stickers on secondhand apps like Danggeun Market. A paper planner, a 다이어리, is still a year-end ritual for many Koreans.",
+        "source": {
+          "name": "The Asia Business Daily",
+          "url": "https://www.asiae.co.kr/en/article/2022120516335068631"
+        },
+        "word": {
+          "ko": "다이어리",
+          "en": "a planner, a diary"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "items": [
+      {
+        "kind": "ahead",
+        "topic": "festival",
+        "headline": "Christmas Eve at the Lotte Town market",
+        "body": "The Lotte Town Christmas Market outside Lotte World Tower in Jamsil has carol and musical performances on Christmas Eve and Christmas Day, and tonight a preview of the musical “Extraordinary Attorney Woo,” which opens early next year. Look for the 17-metre clock tower and the two-storey carousel. It runs 11:30 am to 10 pm until 3 January, free with an online booking or the on-site queue.",
+        "source": {
+          "name": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/lifestyle/people-events/20261210/5-seoul-christmas-markets-to-visit-for-holiday-shopping"
+        },
+        "word": {
+          "ko": "뮤지컬",
+          "en": "a musical"
+        }
+      },
+      {
+        "kind": "evergreen",
+        "topic": "culture",
+        "headline": "Myeongdong Cathedral, a Gothic church in the middle of Seoul",
+        "body": "Korea’s main Catholic church was built of brick and stained glass between 1892 and 1898, on the spot where the first Korean Catholics gathered in 1784. Its basement holds the remains of Korean Catholic martyrs. Mass is held every day, so step in quietly if one is under way.",
+        "source": {
+          "name": "Frommer’s",
+          "url": "https://www.frommers.com/destinations/seoul/attractions/myeongdong-cathedral"
+        },
+        "word": {
+          "ko": "성당",
+          "en": "a Catholic church"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "items": [
+      {
+        "kind": "ahead",
+        "topic": "drama",
+        "headline": "“Mission: Cross 2” lands on Netflix today",
+        "body": "Hwang Jung-min and Yeom Jung-ah return as a retired special-ops agent and his detective wife, pulled back into action when the President asks them to recover a stolen national treasure. It arrives on Christmas Day, the same day “Tantara” releases its third and final part.",
+        "source": {
+          "name": "What’s on Netflix",
+          "url": "https://www.whats-on-netflix.com/news/k-dramas/netflix-k-dramas-december-2026-preview-tantara/"
+        },
+        "word": {
+          "ko": "속편",
+          "en": "a sequel"
+        }
+      },
+      {
+        "kind": "ahead",
+        "topic": "drama",
+        "headline": "Han Hyo-joo’s baseball romance starts tonight",
+        "body": "“On Your Ground” premieres tonight on MBC and airs Fridays and Saturdays at 9:50 pm, also on Viki. Gong Myoung plays a baseball player whose career stalls after a single setback, and Han Hyo-joo a former lawyer turned agent who helps him find his way back to the field.",
+        "source": {
+          "name": "Soompi",
+          "url": "https://www.soompi.com/article/1892465wpp/11-new-k-dramas-to-check-out-in-december-2026"
+        },
+        "word": {
+          "ko": "복귀",
+          "en": "a return, a comeback"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "items": [
+      {
+        "kind": "ahead",
+        "topic": "culture",
+        "headline": "Last chance: Koo Jeong-a at Leeum closes tomorrow",
+        "body": "“KOO JEONG A: OUSSSMOS,” the Seoul-born artist’s solo show at Leeum Museum of Art, ends on Sunday 27 December. Her materials range from sugar cubes and pencil leads to scent and steel; the new centrepiece, MOBIOUSSS, is an 8-metre-wide steel work that looks like tunnels at eye level and an infinity sign from above.",
+        "source": {
+          "name": "The Korea Times",
+          "url": "https://koreatimes.co.kr/lifestyle/arts-theater/20260904/k-art-focus-for-koo-jeong-a-missing-is-part-of-seeing"
+        },
+        "word": {
+          "ko": "폐막",
+          "en": "the closing of a show or event"
+        }
+      },
+      {
+        "kind": "evergreen",
+        "topic": "food",
+        "headline": "Tteokguk: the soup that makes you a year older",
+        "body": "On New Year’s Day many Koreans eat tteokguk, thin ovals of rice cake in broth topped with egg strips, seaweed and scallions. Tradition says a bowl makes you one year older — a nod to the old way of counting age, when everyone aged a year on 1 January. The sliced rice cakes are easy to find in any market.",
+        "source": {
+          "name": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10020609"
+        },
+        "word": {
+          "ko": "떡국",
+          "en": "rice cake soup"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "items": [
+      {
+        "kind": "ahead",
+        "topic": "drama",
+        "headline": "Drama awards week: MBC, KBS and SBS",
+        "body": "The three big broadcasters close the year with live drama awards: MBC on Wednesday 30 December, hosted by Kim Sung-joo and Lee Se-young, then KBS and SBS on New Year’s Eve. Each network honours its own shows, and the night builds up to the top prize, the 대상.",
+        "source": {
+          "name": "Soompi",
+          "url": "https://www.soompi.com/article/1894857wpp/shin-dong-yup-p-o-and-jeon-so-young-confirmed-to-host-2026-sbs-drama-awards"
+        },
+        "word": {
+          "ko": "대상",
+          "en": "the grand prize"
+        }
+      },
+      {
+        "kind": "evergreen",
+        "topic": "culture",
+        "headline": "How Seoul rings in the new year",
+        "body": "On New Year’s Eve crowds gather around Bosingak, the bell pavilion in Jongno, for 제야의 종: after a countdown, the bell is struck 33 times at midnight. Roads around the pavilion close that night, and in recent years the subway has run extra trains until about 2 am.",
+        "source": {
+          "name": "Seoul Metropolitan Government",
+          "url": "https://www.seoul.go.kr/story/bell/pc.html"
+        },
+        "word": {
+          "ko": "제야의 종",
+          "en": "the New Year’s Eve bell"
+        }
+      }
+    ]
   }
 ]

@@ -1032,5 +1032,71 @@
       "ko": "이 드라마 진짜 띵작이야",
       "en": "This drama is a real masterpiece."
     }
+  },
+  {
+    "ko": "솔크",
+    "en": "A solo Christmas",
+    "register": "young",
+    "lit": "short for 솔로 크리스마스 (solo Christmas)",
+    "note": "Because Christmas in Korea is a couples’ holiday, singles joke about spending a 솔크. You will see it all over social media in December, usually with a self-mocking tone.",
+    "example": {
+      "ko": "올해도 솔크야",
+      "en": "Another solo Christmas for me this year."
+    }
+  },
+  {
+    "ko": "호캉스",
+    "en": "A hotel staycation",
+    "register": "casual",
+    "lit": "hotel + vacance (French for holiday)",
+    "note": "A short break spent in a hotel in your own city — pool, room service, no travel. Hotels use the word in their own ads, and it peaks around Christmas and the year’s end.",
+    "example": {
+      "ko": "크리스마스에 호캉스 가기로 했어",
+      "en": "We decided to do a hotel staycation for Christmas."
+    }
+  },
+  {
+    "ko": "갑통알",
+    "en": "Broke after checking my balance",
+    "register": "young",
+    "lit": "short for 갑자기 통장을 보니 알바해야겠다 (“I just looked at my bank account — I need a part-time job”)",
+    "note": "A joking sigh after spending too much, common after year-end shopping and parties. Said about yourself, among friends.",
+    "example": {
+      "ko": "연말에 너무 많이 써서 갑통알이야",
+      "en": "I spent too much at the year’s end — time to find a side job."
+    }
+  },
+  {
+    "ko": "뼈때리다",
+    "en": "To hit painfully close to home",
+    "register": "casual",
+    "lit": "to hit the bone",
+    "note": "Said about a remark that is harsh but true. You will hear it on variety shows when someone gets a blunt piece of advice; 뼈때리는 말 is “a brutally honest comment”.",
+    "example": {
+      "ko": "그 말 진짜 뼈때린다",
+      "en": "Ouch, that is painfully true."
+    }
+  },
+  {
+    "ko": "꾸꾸꾸",
+    "en": "Fully dressed up",
+    "register": "young",
+    "lit": "꾸미고 꾸미고 꾸민 (dressed up, dressed up and dressed up)",
+    "note": "The opposite of 꾸안꾸 (effortless look): going all out on clothes, hair and make-up, often for a party or a date. Fine with friends.",
+    "example": {
+      "ko": "오늘 파티라서 꾸꾸꾸 했어",
+      "en": "There is a party tonight, so I went all out."
+    }
+  },
+  {
+    "ko": "샤라웃",
+    "en": "A shout-out",
+    "register": "young",
+    "lit": "from the English “shout out”",
+    "note": "Borrowed from hip-hop, now used everywhere on social media to thank or praise someone in public: 샤라웃 투 우리 엄마 — “shout-out to my mum”.",
+    "example": {
+      "ko": "도와준 친구한테 샤라웃!",
+      "en": "Shout-out to my friend who helped me!"
+    }
   }
 ]
